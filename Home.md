@@ -133,22 +133,22 @@
 ```markdown
 [Like]
 
-- 리뷰 공감취소
+- レビューいいねキャンセル
     - endpoint: /api/review/unlike
-    - body: review_id: 7, user_id: [laravel1@gmail.com](mailto:laravel1@gmail.com)
+    - body: review_id,　user_id
     - method: DELETE
     - returns:
-- 리뷰 공감
+- レビューいいね
     - endpoint: /api/review/like
-    - body: review_id: 2, user_id: [laravel1@gmail.com](mailto:laravel1@gmail.com)
+    - body: review_id,　user_id
     - method: POST
     - returns:
 
 [Recommendation]
 
-- 사용자 성향에 따른 가게 추천 기능
+- ユーザー属性に応じたお店推薦機能
     - endpoint: /api/recommend/{user_id}
-    - params: user_id: [laravel1@gmail.com](mailto:laravel1@gmail.com)
+    - params: user_id
     - method: GET
     - returns:
 
@@ -156,7 +156,7 @@
 
 - 特定店舗情報照会
     - endpoint: /api/restaurant/{id}
-    - params: id: J001259270
+    - params: id
     - method: GET
     - returns:
 - レストランの追加
@@ -170,7 +170,7 @@
     - returns:
 - 店舗情報検索機能
     - endpoint: /api/search
-    - params: genre: G001, area: Y010, name: 個室居酒屋 いろり屋 iroriya 東京駅八重洲店
+    - params: genre, area, name
     - method: GET
     - returns:
 
@@ -178,12 +178,12 @@
 
 - 店舗検索機能（ジャンル、大地域、中規模地域、店舗名、検索数などを選択して店舗検索が可能）
     - endpoint: /api/search
-    - params: genre: G001, area: Z011, name: 個室居酒屋 いろり屋 iroriya 東京駅八重洲店, lat, lng, start, count
+    - params: genre, area, name, lat, lng, start, count
     - method: GET
     - returns:
 - ユーザーの位置情報に基づく店舗検索機能
     - endpoint: /api/search/nby
-    - params: lat: 34.67, lng: 135.52
+    - params: lat, lng
     - method: GET
     - returns:
 
@@ -191,27 +191,27 @@
 
 - 詳細レビュー照会 (user_id)
     - endpoint: /api/review
-    - params: user_id: [justin010129@gmail.com](mailto:justin010129@gmail.com)
+    - params: user_id
     - method: GET
     - returns:
 - レビュー作成
     - endpoint: /api/review/
-    - body: score: 5, restaurant_id: 1, user_id: [laravel1@gmail.com](mailto:laravel1@gmail.com), content: 맛있어요
+    - body: score, restaurant_id, user_id, content
     - method: POST
     - returns:
 - レビュー範囲照会
     - endpoint: /api/reviews
-    - params: count: 20, page: 1
+    - params: count, page
     - method: GET
     - returns:
 - 詳細レビュー照会 (review_id)
     - endpoint: /api/review
-    - params: review_id: 22
+    - params: review_id
     - method: GET
     - returns:
 - レビュー写真照会
     - endpoint: /api/review/images
-    - params: review_id: 1
+    - params: review_id
     - method: GET
     - returns:
 - レビュー写真のアップロード
@@ -221,7 +221,7 @@
     - returns:
 - 詳細レビュー照会 (restaurant_id)
     - endpoint: /api/review
-    - params: restaurant_id: J001259270
+    - params: restaurant_id
     - method: GET
     - returns:
 
@@ -269,7 +269,7 @@
     - returns:
 - ストーリーリストの作成
     - endpoint: /api/storylist
-    - query / params: user_id, story_name, review_list (배열)
+    - query / params: user_id, story_name, review_list (配列)
     - returns:
 - ストーリーリストの修正
     - endpoint: /api/storylist
