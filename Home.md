@@ -65,7 +65,7 @@
 ---
 <br>
 
-# 5. Figma
+# 5. Figma試案
 <img width="1195" alt="figma" src="https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/55650732/7bf02d36-698a-4ab1-bbc4-76d1e2da774c">
 
 ---
