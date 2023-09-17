@@ -66,7 +66,7 @@
 * レストランのレビューを書くことができます。
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
 
-    <img src="https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/55650732/28147e3e-bcac-4d2f-b393-a0101875a207" width="100" alt="logo"/>![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
 ---
 <br>
 
