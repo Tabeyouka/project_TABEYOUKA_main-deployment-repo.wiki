@@ -63,9 +63,8 @@
     * 食堂名, イメージ, 位置などを提供します。
 * レストランを検索することができます。
     * ユーザーの位置、ジャンルなどを通じて検索できます。
-* レストランのレビューを
-[리뷰 등록](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/125263770/0ffcf453-7a08-4e31-8748-5e0bcee4145d)
-書くことができます。
+* レストランのレビューを書くことができます。
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
 ---
 <br>
