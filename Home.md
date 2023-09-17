@@ -74,7 +74,8 @@
 ---
 <br>
 
-# 6. マイグレーション
+# 6. ERD設計
+<img width="1061" alt="스크린샷 2023-09-17 오후 1 44 06" src="https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/55650732/ce791a9b-e22d-472c-8d61-834f654d610a">
 
 ---
 <br>
