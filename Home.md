@@ -10,12 +10,12 @@
 ---
 <br>
 
-# 1. :grin: サービス紹介
+# 1. サービス紹介
 > **食べようか**は日本のレストラン情報、レビューサービスです。~というモットを持ちながら開発しています。
 ---
 <br>
 
-# 2. :two_men_holding_hands: チームメンバー紹介
+# 2. チームメンバー紹介
 |                                         [キム・ユミン](https://github.com/devYuMinKim)                                          |                                         [チョ・ヒョンジュン](https://github.com/JOHYEONJUN39)                                          |                                         [キム・ヒョン](https://github.com/Hyn2)                                          |                                         [イ・ジュヒョン](https://github.com/d556f8)                                    
 | :--------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
 | <img src="https://avatars.githubusercontent.com/u/55650732?v=4" width=400px alt="ユミン"/> | <img src="https://avatars.githubusercontent.com/u/93760720?v=4" width=400px alt="ヒョンジュン"/> | <img src="https://avatars.githubusercontent.com/u/125263770?v=4" width=400px alt="ヒョン"> | <img src="https://avatars.githubusercontent.com/u/64972038?v=4" width=400px alt="ジュヒョン"/> | 
@@ -47,7 +47,7 @@
 ---
 <br>
 
-# 3. :computer: コア機能
+# 3. コア機能
 * レストランの情報を提供します。
     * 食堂名, イメージ, 位置などを提供します。
 * レストランを検索することができます。
@@ -57,13 +57,13 @@
 ---
 <br>
 
-# 4. :department_store: プロジェクト構造
+# 4. プロジェクト構造
 <p align="center"><img src=""></p>
 
 ---
 <br>
 
-# 5. :video_game: 技術スタック
+# 5. 技術スタック
 * Laravel
 * React
 * MUI
@@ -74,7 +74,7 @@
 ---
 <br>
 
-# 6. :open_file_folder: 更新履歴
+# 6. 更新履歴
 <!--
 예시
 * 0.0.1
@@ -112,6 +112,6 @@
 ---
 <br>
 
-# 7. :pencil2: 追加情報
+# 7. 追加情報
 - メール : gimyumin40@gmail.com
 - [ソースコードリポジトリ](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo)
