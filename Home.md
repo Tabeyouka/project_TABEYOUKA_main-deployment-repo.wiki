@@ -64,7 +64,7 @@
 * レストランを検索することができます。
     * ユーザーの位置、ジャンルなどを通じて検索できます。
 * レストランのレビューを
-![리뷰 등록](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/125263770/0ffcf453-7a08-4e31-8748-5e0bcee4145d)
+[리뷰 등록](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/125263770/0ffcf453-7a08-4e31-8748-5e0bcee4145d)
 書くことができます。
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
 ---
