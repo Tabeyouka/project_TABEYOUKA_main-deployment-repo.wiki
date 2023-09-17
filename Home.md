@@ -74,13 +74,18 @@
 ---
 <br>
 
-# 6. プロジェクト構造
+# 6. マイグレーション
+
+---
+<br>
+
+# 7. プロジェクト構造
 <p align="center"><img src=""></p>
 
 ---
 <br>
 
-# 7. 技術スタック
+# 8. 技術スタック
 
 ### フロントエンド
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -98,7 +103,7 @@
 ---
 <br>
 
-# 8. Git Branch 戦略
+# 9. Git Branch 戦略
 ```markdown
 
 # main
@@ -109,7 +114,7 @@
 ---
 <br>
 
-# 9. Commit Message コンベンション
+# 10. Commit Message コンベンション
 ```markdown
 
 # ✨ feat : 新機能のコミット
@@ -128,7 +133,7 @@
 
 ```
 
-# 10. API文書
+# 11. API文書
 
 ```markdown
 [Like]
