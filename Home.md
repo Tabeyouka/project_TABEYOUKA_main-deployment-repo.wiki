@@ -95,4 +95,23 @@
 ---
 <br>
 
-# 9. API文書
+# 9. Commit Message コンベンション
+```markdown
+
+# ✨ feat : 新機能のコミット
+# 🐛 fix : バグ修正のためのコミット
+# 👷 build : ビルド関連ファイル修正のコミット
+# 🔨 chore : その他細かい修正のコミット(その他変更)
+# 💚 ci : CI 관련 설정 수정에 대한 커밋
+# 📝 docs : ドキュメント修正のコミット
+# 💄 style : UIスタイルに関するコミット
+# 🎨 refactor : コードのリファクタリングに対するコミット
+# ✅ test : テストコードの修正に対するコミット
+# 🎉 init : プロジェクト開始のコミット
+# 🔖 release: リリースへのコミット
+# ➕ plus : add dependency
+# ➖ minus : remove dependency
+
+```
+
+# 10. API文書
