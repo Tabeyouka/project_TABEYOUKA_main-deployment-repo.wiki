@@ -1,9 +1,8 @@
 # 🍙 [食べようか]()
-<!--
+
 <div align="center" style="display:flex;">
-    <img src="/profile/tabeyouka_logo.png" width="100" alt="logo"/>
+    <img src="https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/55650732/28147e3e-bcac-4d2f-b393-a0101875a207" width="100" alt="logo"/>
 </div>
--->
 
 > 福岡で食べようか！
 
@@ -66,13 +65,19 @@
 ---
 <br>
 
-# 5. プロジェクト構造
+# 5. Figma
+<img width="1195" alt="figma" src="https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/55650732/7bf02d36-698a-4ab1-bbc4-76d1e2da774c">
+
+---
+<br>
+
+# 6. プロジェクト構造
 <p align="center"><img src=""></p>
 
 ---
 <br>
 
-# 6. 技術スタック
+# 7. 技術スタック
 * React
 * MUI
 * Laravel
@@ -83,11 +88,11 @@
 ---
 <br>
 
-# 7. Git Branch 戦略
+# 8. Git Branch 戦略
 * main
 * develop
 * feature
 ---
 <br>
 
-# 8. API文書
+# 9. API文書
