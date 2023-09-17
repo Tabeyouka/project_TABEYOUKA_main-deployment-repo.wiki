@@ -73,9 +73,9 @@
 <br>
 
 # 6. 技術スタック
-* Laravel
 * React
 * MUI
+* Laravel
 * Docker
 * MySQL
 * AWS EC2
