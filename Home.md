@@ -89,9 +89,13 @@
 <br>
 
 # 8. Git Branch 戦略
-* main
-* develop
-* feature
+```markdown
+
+# main
+# develop
+# feature
+
+```
 ---
 <br>
 
