@@ -175,7 +175,8 @@
     - body: `id`, `score`
     - method: POST
 - ユーザーの位置情報に基づく店舗検索機能
-    - endpoint: /api/restaurant/J001051651
+    - endpoint: /api/restaurant/{restaurant_id}
+    - params: `restaurant_id`
     - method: GET
 - 店舗情報検索機能
     - endpoint: /api/search
@@ -186,34 +187,34 @@
 [Search]
 - 店舗検索機能（ジャンル、大地域、中規模地域、店舗名、検索数などを選択して店舗検索が可能）
     - endpoint: /api/search
-    - params: `genre`, `area`, `name`, `lat`, `lng`, `start`, `count`
+    - query: `genre`, `area`, `name`, `lat`, `lng`, `start`, `count`
     - method: GET
 - ユーザーの位置情報に基づく店舗検索機能
     - endpoint: /api/search/nby
-    - params: `lat`, `lng`
+    - query: `lat`, `lng`
     - method: GET
 
 
 [Review]
 - 詳細レビュー照会 (user_id)
     - endpoint: /api/review
-    - params: `user_id`
+    - query: `user_id`
     - method: GET
 - レビュー作成
-    - endpoint: /api/review/
+    - endpoint: /api/review
     - body: `score`, `restaurant_id`, `user_id`, `content`
     - method: POST
 - レビュー範囲照会
     - endpoint: /api/reviews
-    - params: `count`, `page`
+    - query: `count`, `page`
     - method: GET
 - 詳細レビュー照会 (review_id)
     - endpoint: /api/review
-    - params: `review_id`
+    - query: `review_id`
     - method: GET
 - レビュー写真照会
     - endpoint: /api/review/images
-    - params: `review_id`
+    - query: `review_id`
     - method: GET
 - レビュー写真のアップロード
     - endpoint: /api/review/image
@@ -221,7 +222,7 @@
     - method: POST
 - 詳細レビュー照会 (restaurant_id)
     - endpoint: /api/review
-    - params: `restaurant_id`
+    - query: `restaurant_id`
     - method: GET
 
 
@@ -232,9 +233,11 @@
     - method: POST
 - ユーザー情報の読み込み
     - endpoint: /api/user
+    - query: `user_id`
     - method: GET
 - 退会
     - endpoint: /api/user
+    - query: `id`
     - method: DELETE
 - 新規/既存ユーザーログイン
     - endpoint: /api/user
