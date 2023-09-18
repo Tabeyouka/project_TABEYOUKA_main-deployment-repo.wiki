@@ -54,8 +54,7 @@
 従来はクロールでレストラン情報を取得していましたが、hotpepperオープンAPIを活用してより多様な情報を取得できるように改善しました。
 3. **Googleソーシャルログイン導入**  
 ログイン方式をGoogleソーシャルログインに変更することで、ユーザーの立場で別途の会員登録プロセスなしで簡単にログインできるように改善しました。
-
-![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXoyM2k1cW9venhqeDZzMmRmN2w5OW51bXQwaHlzam4zeTFkOWdyayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Yk2sf52zEiIWKkje96/giphy.gif)
+  ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXoyM2k1cW9venhqeDZzMmRmN2w5OW51bXQwaHlzam4zeTFkOWdyayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Yk2sf52zEiIWKkje96/giphy.gif)
 
 ---
 <br>
@@ -67,8 +66,7 @@
     * ユーザーの位置、ジャンルなどを通じて検索できます。
 * レストランのレビューを書くことができます。
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
-
-![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
+    ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
 ---
 <br>
 
