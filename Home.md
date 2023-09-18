@@ -67,7 +67,9 @@
 * レストランのレビューを書くことができます。
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
     ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
-* 利用者がレビューを登録したお店の情報をGoogleマップを通して見ることができます。
+* プロフィルページ
+    * 過去に登録したレビュー、そしてレビューを残したお店の情報をGoogleマップを通して見ることができます。
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExamowZzRrZ2w5amg1bHg1MmUzdXNpMWFlZDdnc3drYmdyazM2eGl6diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mOcPqD1f94djriKS61/giphy.gif)
 
 ---
 <br>
