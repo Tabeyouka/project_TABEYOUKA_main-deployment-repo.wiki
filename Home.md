@@ -60,10 +60,34 @@
 <br>
 
 # 4. 機能
-* レストランの情報を提供します。
-    * 食堂名, イメージ, 位置などを提供します。
-* レストランを検索することができます。
-    * ユーザーの位置、ジャンルなどを通じて検索できます。
+### レストランの情報を提供します。  
+* 食堂名, イメージ, 位置などを提供します。  
+![가게정보](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/9fd07e37-504f-40d9-87a4-37d7b22086e1)  
+### レストランを検索することができます。  
+* 現在地を基盤に情報を検索。  
+    * テスト環境が韓国なので検索結果がございません。  
+![현재위치](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/89ec69f5-7667-4718-80e4-1a10eca2e1e2)
+* エリア名を基盤に情報を検索。  
+    * 都道府県を検索し、地域を選択することができます。  
+![지역이름 검색](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/fc960207-b767-4b16-a4e9-379906b39328)
+* 都道府県を基盤に情報を検索。  
+    * 都道府県を選択し、地域を選択することができます。  
+![지역이름 선택](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/0f46b4c0-5341-47cd-b12c-02a521f0fd8a)
+* カテゴリーを基盤に情報を検索。  
+    * 食べたいメニューがあればカテゴリー利用をおすすめします。  
+![카테고리 검색](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/a44d099e-0b15-47d3-81bb-c9ac38aa9a9c)
+* 店に名前を基盤に情報を検索。  
+     * 店の名前をご存知なら検索してみましょう。  
+![가게이름 검색](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/ab4f91ca-25a9-4220-a7c5-bea356eb21d4)  
+* スクロールを下ろすと新しく情報をもらう。  
+  * スクロールを最下段におろしたら次の情報を要請します。  
+![무한스크롤](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/19f01705-026f-475e-9ffe-87312a270779)  
+* 新しい条件で情報を再検索。  
+  * 検索結果から新しい条件で検索することができます。  
+![재검색](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/fbaac046-61e0-4ab8-a086-231d8ab9a110)  
+* グーグルマップに店が表示される。  
+  * 検索結果をグーグルマップに表示し、店の位置を見たり店の情報を見ることができます。  
+![지도로 검색](https://github.com/Tabeyouka/project_TABEYOUKA_main-deployment-repo/assets/93760720/024af576-66ad-417d-b0c9-bfdf4770505a)  
 * レストランのレビューを書くことができます。
     * マイページで自分が書いたレビューを確認することができ、他のユーザーのレビューを確認することも可能です。
     ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenc3dzlkZDN3dDhuYWthYTdteDBnb20xd3g0cmV1dDZrNDhpeTJkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4fpXMO7liO8oKhNAPo/giphy.gif)
